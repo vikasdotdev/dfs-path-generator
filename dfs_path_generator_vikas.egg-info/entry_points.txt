@@ -1,0 +1,2 @@
+[console_scripts]
+generate-dfs-path = generator:generate_dfs_path
